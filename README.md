@@ -55,4 +55,3 @@ Serious C Student Neuro™. Professor Neuro, PhD in "Fuck around and Find out"
 </p>
 
 ---
-<p align="center"><i>⭐️ From <a href="https://github.com/neurmancer">neurmancer</a></i></p>
