@@ -12,8 +12,8 @@
 
 Serious C Student Neuro™. Professor Neuro, PhD in "Fuck around and Find out"
 
-&nbsp;Currently learning **Learning C**  
-&nbsp;Fun fact: **I have ADHD**
+&nbsp;Currently: **Learning C**  
+&nbsp;Fun fact: **I have ADHD and very bad sense of 'Polished READMEs'**
 
 ### 🛠️ Tech Stack
 
