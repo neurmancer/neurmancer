@@ -32,7 +32,7 @@ Serious C Student Neuro™. Professor Neuro, PhD in "Fuck around and Find out"
 
 <p align="left">
   <a href="https://instagram.com/arda.safak13" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="neurmancer.github.io">Website</a>
+  <a href="https://neurmancer.github.io">Website (I ran out of cool tags for this one)</a><br>
   <a href="mailto:m.arda.safak06@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
