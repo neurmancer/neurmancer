@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-labelledby="title desc">
-  <title id="title">NeurOS — the bits and pieces</title><desc id="desc">A list of NeurOS components: bootloader, kernel, packages, desktop, installer, and ISO.</desc>
-  <rect x="4" y="4" width="1192" height="192" fill="#0d1422" stroke="#8798b3" stroke-width="2"/>
-  <rect x="5" y="5" width="1190" height="31" fill="#27334b"/>
-  <text x="16" y="26" fill="#c6d3ea" font-family="monospace" font-size="15">neuros_stuff.txt</text>
-  <text x="1177" y="26" text-anchor="end" fill="#c6d3ea" font-family="monospace" font-size="15">[x]</text>
-  <text x="26" y="74" fill="#00eb74" font-family="monospace" font-size="18">$ ls neuros/</text>
-  <text x="27" y="112" fill="#c170ff" font-family="monospace" font-size="18">bootloader/   kernel/   packages/   desktop/   installer/   iso/</text>
-  <text x="27" y="160" fill="#8798b3" font-family="monospace" font-size="16">// yes it's still being worked on. yes there are many repos.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="210" viewBox="0 0 720 210" role="img" aria-labelledby="title desc">
+  <title id="title">NeurOS — how did we get here?</title><desc id="desc">A fictional terminal exchange about the NeurOS project's growing scope.</desc>
+  <rect x="3" y="3" width="714" height="204" fill="#0d1422" stroke="#8798b3" stroke-width="2"/>
+  <rect x="4" y="4" width="712" height="30" fill="#27334b"/>
+  <text x="15" y="25" fill="#c6d3ea" font-family="monospace" font-size="15">neuros_stuff.txt</text>
+  <text x="700" y="25" text-anchor="end" fill="#c6d3ea" font-family="monospace" font-size="15">[x]</text>
+  <text x="20" y="68" fill="#00eb74" font-family="monospace" font-size="18">$ make my-desktop-cool</text>
+  <text x="20" y="102" fill="#c6d3ea" font-family="monospace" font-size="17">adding desktop...     done</text>
+  <text x="20" y="133" fill="#c6d3ea" font-family="monospace" font-size="17">adding bootloader...  wait what</text>
+  <text x="20" y="164" fill="#c170ff" font-family="monospace" font-size="17">adding kernel...      oh for fuck's sake</text>
+  <text x="20" y="193" fill="#aabbd7" font-family="monospace" font-size="14">// still working on this shit btw</text>
 </svg>

@@ -4,12 +4,15 @@
 
 <br />
 
-**[ NEUROS ](#neuros--what-the-hell-am-i-building)** &nbsp; · &nbsp; **[ PROJECT ARCHIVE ](#projects-and-other-shit)** &nbsp; · &nbsp; **[ CONTACT OPERATOR ](#hit-me-up)**
+**[ NEUROS ](#neuros--what-the-hell-am-i-building)** &nbsp; · &nbsp; **[ PROJECTS AND SHIT ](#projects-and-other-shit)** &nbsp; · &nbsp; **[ HIT ME UP ](#hit-me-up)**
 
 <br />
 
-<img src="assets/midnight-relay/operator.svg" alt="Professor Neuro™, PhD in Fuck around and Find out. Currently learning C." width="59%" />
-<a href="https://github.com/neurmancer/ShittyJukeBoxCLI"><img src="assets/midnight-relay/radioport.svg" alt="Radioport: terminal music for low-level gremlins. Open the project." width="39%" /></a>
+<img src="assets/midnight-relay/operator.svg" alt="Professor Neuro™, PhD in Fuck around and Find out. Currently learning C." width="100%" />
+
+<br />
+
+<a href="https://github.com/neurmancer/ShittyJukeBoxCLI"><img src="assets/midnight-relay/radioport.svg" alt="Shitty Jukebox Ω², aka Radioport. Do not close this terminal. Click for the project." width="100%" /></a>
 
 </div>
 
@@ -19,7 +22,7 @@
 
 ## NeurOS // what the fuck am I building?
 
-<img src="assets/midnight-relay/system-map.svg" alt="NeurOS bits and pieces: bootloader, kernel, packages, desktop, installer and ISO. Still in development." width="100%" />
+<img src="assets/midnight-relay/system-map.svg" alt="A fictional terminal: make my-desktop-cool. Adding desktop... done. Adding bootloader... wait what. Adding kernel... oh for fuck’s sake. Still in development." width="100%" />
 
 Lowkey I wanted to make my desktop cool and somehow ended up working on an Arch-based system with a bunch of repos. So... here they are:
 
