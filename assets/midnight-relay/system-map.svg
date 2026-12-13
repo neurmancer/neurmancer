@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-labelledby="title desc">
+  <title id="title">NeurOS — the bits and pieces</title><desc id="desc">A list of NeurOS components: bootloader, kernel, packages, desktop, installer, and ISO.</desc>
+  <rect x="4" y="4" width="1192" height="192" fill="#0d1422" stroke="#8798b3" stroke-width="2"/>
+  <rect x="5" y="5" width="1190" height="31" fill="#27334b"/>
+  <text x="16" y="26" fill="#c6d3ea" font-family="monospace" font-size="15">neuros_stuff.txt</text>
+  <text x="1177" y="26" text-anchor="end" fill="#c6d3ea" font-family="monospace" font-size="15">[x]</text>
+  <text x="26" y="74" fill="#00eb74" font-family="monospace" font-size="18">$ ls neuros/</text>
+  <text x="27" y="112" fill="#c170ff" font-family="monospace" font-size="18">bootloader/   kernel/   packages/   desktop/   installer/   iso/</text>
+  <text x="27" y="160" fill="#8798b3" font-family="monospace" font-size="16">// yes it's still being worked on. yes there are many repos.</text>
+</svg>

@@ -1,53 +1,81 @@
-<p align="center">
-  <a href="https://github.com/neurmancer">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=420&text=Sup%3F" alt="Sup?" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=580&height=44&lines=Anything%20I%20can%20achieve%20with%20C...I'll" alt="Typing headlines" />
-</p>
+<img src="assets/midnight-relay/header.svg" alt="Sup? I’m Neuro™. Serious C student and professional fuck around and find out-er." width="100%" />
 
-### About Me
+<br />
 
-Serious C Student Neuro™. Professor Neuro, PhD in "Fuck around and Find out"
+**[ NEUROS ](#neuros--what-the-hell-am-i-building)** &nbsp; · &nbsp; **[ PROJECT ARCHIVE ](#projects-and-other-shit)** &nbsp; · &nbsp; **[ CONTACT OPERATOR ](#hit-me-up)**
 
-&nbsp;Currently: **Learning C**  
-&nbsp;Fun fact: **I have ADHD and very bad sense of 'Polished READMEs'**
+<br />
 
-### 🛠️ Tech Stack
+<img src="assets/midnight-relay/operator.svg" alt="Professor Neuro™, PhD in Fuck around and Find out. Currently learning C." width="59%" />
+<a href="https://github.com/neurmancer/ShittyJukeBoxCLI"><img src="assets/midnight-relay/radioport.svg" alt="Radioport: terminal music for low-level gremlins. Open the project." width="39%" /></a>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim" />
-  <img src="https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white" alt="Vim" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
+</div>
 
-### Hit me up
-
-<p align="left">
-  <a href="https://instagram.com/arda.safak13" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://neurmancer.github.io">Website (I ran out of cool tags for this one)</a><br>
-  <a href="mailto:m.arda.safak06@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=neurmancer&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=neurmancer&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
-</p>
-
-
-### 💭 Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
-</p>
+> **Sup?** Serious C Student Neuro™ here. I like figuring out how shit works, trying to make my own version and then adding way too much stuff to it.
 
 ---
+
+## NeurOS // what the fuck am I building?
+
+<img src="assets/midnight-relay/system-map.svg" alt="NeurOS bits and pieces: bootloader, kernel, packages, desktop, installer and ISO. Still in development." width="100%" />
+
+Lowkey I wanted to make my desktop cool and somehow ended up working on an Arch-based system with a bunch of repos. So... here they are:
+
+<div align="center">
+
+[ **THE DESKTOP** ](https://github.com/Neuro-Software-Distribution/Neuro-s-Arch-Dotfiles) &nbsp; · &nbsp; [ **THE ISO** ](https://github.com/neurmancer/NeurOS-ISO)
+
+<sub>Development in progress. Some pieces still need testing and validation.</sub>
+
+</div>
+
+---
+
+## Projects and other shit
+
+Some stuff I've been working on (when I should probably be doing something else):
+
+- [**Axon**](https://github.com/neurmancer/Axon) — a package manager frontend for Arch and NeurOS.
+- [**Shitty Jukebox Ω² / Radioport**](https://github.com/neurmancer/ShittyJukeBoxCLI) — a music player in the terminal with lyrics, playlists and way too many features lol.
+- [**Cyberspace**](https://github.com/Neuro-Software-Distribution/Cyberspace) — a todo app in C that somehow ended up with a jukebox.
+- [**MANIC**](https://github.com/neurmancer/MANIC) — Manim inspired animations in C. Yeah I stole the idea :/
+
+[More repos if you're curious](https://github.com/neurmancer?tab=repositories)
+
+---
+
+## Tech stack and shit
+
+`C` &nbsp; `Linux` &nbsp; `Shell` &nbsp; `Git` &nbsp; `SQLite` &nbsp; `GTK` &nbsp; `Arch` &nbsp; `Embedded`
+
+<sub>Anything I can achieve with C... I'll</sub>
+
+---
+
+<details>
+<summary><b>telemetry.log // GitHub stats</b></summary>
+<br />
+<div align="center">
+<img src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=neurmancer&amp;show_icons=true&amp;theme=tokyonight&amp;title_color=c170ff&amp;icon_color=00eb74&amp;hide_border=true&amp;bg_color=090d16" alt="GitHub statistics for neurmancer" width="49%" />
+<img src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=neurmancer&amp;layout=compact&amp;theme=tokyonight&amp;title_color=c170ff&amp;hide_border=true&amp;bg_color=090d16&amp;langs_count=8" alt="Languages used in GitHub repositories" width="49%" />
+</div>
+</details>
+
+## Hit me up
+
+<div align="center">
+
+[ **WEBSITE ↗** ](https://neurmancer.github.io) &nbsp; · &nbsp; [ **INSTAGRAM ↗** ](https://instagram.com/arda.safak13) &nbsp; · &nbsp; [ **EMAIL ↗** ](mailto:m.arda.safak06@gmail.com) &nbsp; · &nbsp; [ **NSD ↗** ](https://github.com/Neuro-Software-Distribution)
+
+<br />
+
+`[ BUILT WITH C ]` &nbsp; `[ SCOPE EXPANSION ]` &nbsp; 
+
+<br />
+
+<sub>It compiled on my machine™</sub><br />
+<sub>Thanks for wasting your time here &lt;3</sub>
+
+</div>

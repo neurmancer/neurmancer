@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+  <title id="title">Sup? — Neuro™</title>
+  <desc id="desc">A homemade terminal window with Neuro's name and a blinking-style cursor.</desc>
+  <rect x="6" y="7" width="1185" height="335" fill="#090d16" stroke="#8291aa" stroke-width="2"/>
+  <rect x="7" y="8" width="1183" height="32" fill="#27334b"/>
+  <text x="19" y="30" fill="#c6d3ea" font-family="monospace" font-size="16">neuro@computer: ~</text>
+  <text x="1169" y="30" text-anchor="end" fill="#c6d3ea" font-family="monospace" font-size="17">_  □  x</text>
+  <text x="45" y="90" fill="#00eb74" font-family="monospace" font-size="18">neuro@computer:~$ <tspan fill="#c6d3ea">./hello.sh</tspan></text>
+  <text x="47" y="156" fill="#c170ff" font-family="monospace" font-weight="bold" font-size="59">Sup?</text>
+  <text x="46" y="224" fill="#edf4ff" font-family="monospace" font-weight="bold" font-size="65">I'm Neuro™<tspan fill="#00eb74">_</tspan></text>
+  <text x="48" y="274" fill="#c6d3ea" font-family="monospace" font-size="18">Serious C Student. Professional fuck around &amp; find out-er.</text>
+  <text x="49" y="316" fill="#8798b3" font-family="monospace" font-size="15">// pls excuse the mess, this README is also a work in progress</text>
+  <text x="955" y="100" fill="#5a96ff" font-family="monospace" font-size="16">.--------.</text>
+  <text x="955" y="121" fill="#5a96ff" font-family="monospace" font-size="16">|  ^  ^  |</text>
+  <text x="955" y="142" fill="#5a96ff" font-family="monospace" font-size="16">|   &gt;    |</text>
+  <text x="955" y="163" fill="#5a96ff" font-family="monospace" font-size="16">|  \__/  |</text>
+  <text x="955" y="184" fill="#5a96ff" font-family="monospace" font-size="16">'--------'</text>
+  <text x="944" y="214" fill="#8798b3" font-family="monospace" font-size="13">my other braincell</text>
+</svg>

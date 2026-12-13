@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="300" viewBox="0 0 470 300" role="img" aria-labelledby="title desc">
+  <title id="title">Shitty Jukebox player</title><desc id="desc">A homemade terminal music player illustration.</desc>
+  <rect x="3" y="3" width="464" height="294" fill="#0d1422" stroke="#8798b3" stroke-width="2"/>
+  <rect x="4" y="4" width="462" height="32" fill="#27334b"/>
+  <text x="15" y="26" fill="#c6d3ea" font-family="monospace" font-size="15">shitty_jukebox_omega_final_final</text>
+  <text x="440" y="26" text-anchor="end" fill="#c6d3ea" font-family="monospace" font-size="15">[x]</text>
+  <text x="22" y="80" fill="#c170ff" font-family="monospace" font-weight="bold" font-size="21">SHITTY JUKEBOX Ω²</text>
+  <text x="22" y="115" fill="#c6d3ea" font-family="monospace" font-size="15">aka Radioport (rebranding lol)</text>
+  <text x="22" y="155" fill="#00eb74" font-family="monospace" font-size="17">▂ ▅ ▃ ▇ ▄ ▆ ▂ ▅ ▃ ▆ ▄ ▂</text>
+  <text x="22" y="194" fill="#8798b3" font-family="monospace" font-size="14">[ music goes here... probably ]</text>
+  <path d="M22 218H445" stroke="#8798b3" stroke-dasharray="5 5"/>
+  <text x="22" y="257" fill="#c6d3ea" font-family="monospace" font-size="15">[ &lt;&lt; ]  [ &gt; ]  [ || ]  [ &gt;&gt; ]</text>
+  <text x="22" y="280" fill="#8798b3" font-family="monospace" font-size="12">(click to see the actual project)</text>
+</svg>

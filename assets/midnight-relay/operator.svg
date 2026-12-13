@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title">
+  <title id="title">about_me.txt — Neuro's terminal</title>
+  <rect x="3" y="3" width="714" height="294" fill="#0d1422" stroke="#8798b3" stroke-width="2"/>
+  <rect x="4" y="4" width="712" height="32" fill="#27334b"/>
+  <text x="15" y="26" fill="#c6d3ea" font-family="monospace" font-size="15">about_me.txt - probably vim</text>
+  <text x="690" y="26" text-anchor="end" fill="#c6d3ea" font-family="monospace" font-size="15">[x]</text>
+  <text x="20" y="75" fill="#00eb74" font-family="monospace" font-size="18">$ cat about_me.txt</text>
+  <text x="20" y="116" fill="#c6d3ea" font-family="monospace" font-size="17">Professor Neuro™, PhD in</text>
+  <text x="20" y="145" fill="#c6d3ea" font-family="monospace" font-size="17">"Fuck around and Find out"</text>
+  <text x="20" y="191" fill="#c170ff" font-family="monospace" font-size="17">Currently: learning C (still lol)</text>
+  <text x="20" y="225" fill="#c6d3ea" font-family="monospace" font-size="16">Polished READMEs: not my specialty</text>
+  <text x="20" y="272" fill="#00eb74" font-family="monospace" font-size="18">$ █</text>
+</svg>
